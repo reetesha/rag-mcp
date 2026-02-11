@@ -1,0 +1,1 @@
+Built a small GenAI assistant where queries were routed between a retrieval pipeline and backend tools using a routing layer. This pattern is similar to MCP-based architectures used in enterprise copilots.
