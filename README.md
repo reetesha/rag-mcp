@@ -17,7 +17,8 @@ That’s why tool integration is essential in enterprise GenAI systems.
 **Steps to run the app:**
 
 1. pip3 install -r requirements.txt
-2. Run the app 
+2. Run the app
+   
 **streamlit run src/app.py**
 
 Step 1 — Problem Statement
@@ -291,6 +292,7 @@ For heavy workloads like indexing and ingestion, I would use async pipelines wit
 Finally, I would scale vector search and inference horizontally behind load balancers and add observability and cost monitoring.
 
 **App Output :**
+From Reetesh Agrawal
 
 
 
